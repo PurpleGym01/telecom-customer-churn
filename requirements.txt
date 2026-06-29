@@ -1,0 +1,11 @@
+pandas
+numpy==2.4.0
+matplotlib
+seaborn
+scikit-learn
+xgboost
+catboost
+shap
+joblib
+jupyter
+notebook
